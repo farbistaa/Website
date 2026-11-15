@@ -510,7 +510,7 @@ Navigating the UK Standard Visitor Visa process requires meticulous preparation 
       <p className="text-white/80 text-base sm:text-lg leading-relaxed">Stop guessing about financial proofs and ties. Get your UK Standard Visitor Visa application assessed by a licensed RCIC and align your documents with UKVI expectations.</p>
     </div>
     <div className="flex flex-col sm:flex-row gap-4 justify-center">
-      <a href="https://riffathmohaimen.setmore.com/" target="_blank" rel="noopener noreferrer" aria-label="Book a consultation" className="inline-flex items-center justify-center bg-white text-primary hover:bg-white/90 rounded-full font-bold text-base px-10 h-12 hover:scale-105 transition-all duration-300 w-full sm:w-auto">
+      <a href="https://calendly.com/riffatmohaimen" target="_blank" rel="noopener noreferrer" aria-label="Book a consultation" className="inline-flex items-center justify-center bg-white text-primary hover:bg-white/90 rounded-full font-bold text-base px-10 h-12 hover:scale-105 transition-all duration-300 w-full sm:w-auto">
         Book Consultation 
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="ml-2 h-5 w-5 inline"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
       </a>

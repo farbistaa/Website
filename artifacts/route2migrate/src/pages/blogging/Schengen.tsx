@@ -17,7 +17,7 @@ export interface BlogPost {
 }
 
 // 2. Extracted Constants
-const BOOKING_URL = "https://riffathmohaimen.setmore.com/";
+const BOOKING_URL = "https://calendly.com/riffatmohaimen";
 
 const schengenCountries = [
   "Austria", "Belgium", "Bulgaria", "Croatia", "Czech Republic", "Denmark",

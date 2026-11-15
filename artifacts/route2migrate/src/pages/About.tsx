@@ -163,7 +163,7 @@ export default function AboutPage() {
               ))}
             </motion.div>
             <motion.div variants={fadeUp} className="flex flex-wrap gap-3 justify-center">
-              <a href="https://riffathmohaimen.setmore.com/" target="_blank" rel="noopener noreferrer" aria-label="Book a free consultation via Calendly">
+              <a href="https://calendly.com/riffatmohaimen" target="_blank" rel="noopener noreferrer" aria-label="Book a free consultation via Calendly">
                 <Button className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 h-11 font-semibold glow-primary-sm transition-all duration-300">
                   Book a Consultation <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
                 </Button>
@@ -391,7 +391,7 @@ export default function AboutPage() {
                 </div>
 
                 <a
-                  href="https://riffathmohaimen.setmore.com/"
+                  href="https://calendly.com/riffatmohaimen"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Book a consultation via Calendly"
@@ -517,7 +517,7 @@ export default function AboutPage() {
               <h2 className="text-4xl font-serif font-bold text-foreground mb-6">Ready to Work with a Real Expert?</h2>
               <p className="text-muted-foreground text-lg leading-relaxed mb-10 max-w-xl mx-auto">Speak directly with RCIC Riffat H. Mohaimen, bringing 10+ years of Canadian immigration experience and a personalized approach to every client. With offices in Canada and Bangladesh, expert guidance is within reach.</p>
               <a
-                href="https://riffathmohaimen.setmore.com/"
+                href="https://calendly.com/riffatmohaimen"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Book a free consultation via Calendly"

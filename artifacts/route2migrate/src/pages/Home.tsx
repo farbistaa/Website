@@ -378,7 +378,7 @@ export default function HomePage() {
             {/* Buttons */}
             <motion.div variants={fadeUp} className="flex flex-col sm:flex-row gap-3 mb-12 sm:mb-16 justify-center">
               <a
-                href="https://riffathmohaimen.setmore.com/"
+                href="https://calendly.com/riffatmohaimen"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Book a consultation via Setmore"
@@ -741,7 +741,7 @@ export default function HomePage() {
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <a
-                    href="https://riffathmohaimen.setmore.com/"
+                    href="https://calendly.com/riffatmohaimen"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Book a consultation via Setmore"

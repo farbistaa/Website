@@ -184,7 +184,7 @@ export default function ContactPage() {
                 contact@rmigrate.ca
               </a>
               <a
-                href="https://riffathmohaimen.setmore.com/"
+                href="https://calendly.com/riffatmohaimen"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2.5 bg-primary text-white text-sm font-semibold px-5 py-3 rounded-full hover:bg-primary/90 transition-all duration-200 focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-2"
@@ -386,7 +386,7 @@ export default function ContactPage() {
               <div className="flex flex-col sm:flex-row gap-3 justify-center">
                 <Button asChild className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 h-11 font-semibold transition-all duration-300">
                   <a
-                    href="https://riffathmohaimen.setmore.com/"
+                    href="https://calendly.com/riffatmohaimen"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Book a consultation via Calendly"

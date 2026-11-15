@@ -55,7 +55,7 @@ We offer four structured consultation packages to perfectly match the depth of s
       <li className="flex gap-3 items-start"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" className="text-blue-500 mt-1 shrink-0 w-4 h-4"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Actionable Next Steps</span></li>
       <li className="flex gap-3 items-start"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" className="text-blue-500 mt-1 shrink-0 w-4 h-4"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Post-Consultation Support (1 follow-up email)</span></li>
     </ul>
-    <a href="https://riffathmohaimen.setmore.com/" target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex items-center justify-center gap-2 bg-blue-50 text-blue-700 px-4 py-3 rounded-lg text-sm font-semibold hover:bg-blue-100 transition-colors">Book This Package</a>
+    <a href="https://calendly.com/riffatmohaimen" target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex items-center justify-center gap-2 bg-blue-50 text-blue-700 px-4 py-3 rounded-lg text-sm font-semibold hover:bg-blue-100 transition-colors">Book This Package</a>
   </div>
   <div className="flex flex-col rounded-2xl border border-gray-200 bg-white p-8 shadow-sm hover:shadow-xl hover:border-emerald-300 transition-all duration-300">
     <div className="flex justify-between items-start mb-2">
@@ -74,7 +74,7 @@ We offer four structured consultation packages to perfectly match the depth of s
       <li className="flex gap-3 items-start"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" className="text-emerald-500 mt-1 shrink-0 w-4 h-4"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Actionable Next Steps</span></li>
       <li className="flex gap-3 items-start"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" className="text-emerald-500 mt-1 shrink-0 w-4 h-4"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Post-Consultation Support (2 follow-up emails)</span></li>
     </ul>
-    <a href="https://riffathmohaimen.setmore.com/" target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex items-center justify-center gap-2 bg-emerald-50 text-emerald-700 px-4 py-3 rounded-lg text-sm font-semibold hover:bg-emerald-100 transition-colors">Book This Package</a>
+    <a href="https://calendly.com/riffatmohaimen" target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex items-center justify-center gap-2 bg-emerald-50 text-emerald-700 px-4 py-3 rounded-lg text-sm font-semibold hover:bg-emerald-100 transition-colors">Book This Package</a>
   </div>
   <div className="flex flex-col rounded-2xl border-2 border-primary/60 bg-primary/5 p-8 shadow-lg hover:shadow-xl transition-all duration-300 relative">
     <div className="absolute top-0 right-0 -mt-3 -mr-3 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full shadow-md">MOST POPULAR</div>
@@ -95,7 +95,7 @@ We offer four structured consultation packages to perfectly match the depth of s
       <li className="flex gap-3 items-start"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" className="text-primary mt-1 shrink-0 w-4 h-4"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Actionable Next Steps</span></li>
       <li className="flex gap-3 items-start"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" className="text-primary mt-1 shrink-0 w-4 h-4"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Priority Post-Consultation Support</span></li>
     </ul>
-    <a href="https://riffathmohaimen.setmore.com/" target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex items-center justify-center gap-2 bg-primary text-white px-4 py-3 rounded-lg text-sm font-semibold hover:bg-primary/90 transition-colors">Book This Package</a>
+    <a href="https://calendly.com/riffatmohaimen" target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex items-center justify-center gap-2 bg-primary text-white px-4 py-3 rounded-lg text-sm font-semibold hover:bg-primary/90 transition-colors">Book This Package</a>
   </div>
   <div className="flex flex-col rounded-2xl border border-gray-200 bg-white p-8 shadow-sm hover:shadow-xl hover:border-rose-300 transition-all duration-300">
     <div className="flex justify-between items-start mb-2">
@@ -115,7 +115,7 @@ We offer four structured consultation packages to perfectly match the depth of s
       <li className="flex gap-3 items-start"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" className="text-rose-500 mt-1 shrink-0 w-4 h-4"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Detailed Legal Remedy & Re-application Strategy</span></li>
       <li className="flex gap-3 items-start"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" className="text-rose-500 mt-1 shrink-0 w-4 h-4"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Priority Post-Consultation Support</span></li>
     </ul>
-    <a href="https://riffathmohaimen.setmore.com/" target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex items-center justify-center gap-2 bg-rose-50 text-rose-700 px-4 py-3 rounded-lg text-sm font-semibold hover:bg-rose-100 transition-colors">Book This Package</a>
+    <a href="https://calendly.com/riffatmohaimen" target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex items-center justify-center gap-2 bg-rose-50 text-rose-700 px-4 py-3 rounded-lg text-sm font-semibold hover:bg-rose-100 transition-colors">Book This Package</a>
   </div>
 </div>
 
@@ -128,7 +128,7 @@ Ready to take the first step? Secure your appointment directly through our onlin
     <span className="h-8 w-8 rounded-full bg-primary/20 text-white grid place-items-center font-bold text-sm border border-primary/40">&#9679;</span>
     <h4 className="font-bold text-slate-100 m-0 text-base uppercase tracking-wider">Self Assisted Appointment Booking System</h4>
   </div>
-  <iframe src="https://riffathmohaimen.setmore.com/" style="width: 100%; height: 850px; border: none;" title="Schedule a Consultation with Route 2 Migrate"></iframe>
+  <iframe src="https://calendly.com/riffatmohaimen" style="width: 100%; height: 850px; border: none;" title="Schedule a Consultation with Route 2 Migrate"></iframe>
 </div>
 
 ## Immigration Consultation FAQ

@@ -759,7 +759,7 @@ Navigating the Canadian visa application process can be complex, especially with
       <h3 className="text-2xl sm:text-3xl font-serif font-bold text-white mb-6 leading-tight">Ready to Submit with Confidence?</h3>
       <p className="text-white/80 text-base sm:text-lg leading-relaxed mb-8 max-w-2xl mx-auto">Stop guessing about IRPA compliance, SOP critique, financial proof gaps, GCMS refusal analysis, and PPR timeline management. Get your DIY visa application audited by a licensed RCIC before you submit to IRCC.</p>
       <div className="flex flex-col sm:flex-row gap-3 justify-center items-center">
-        <a href="https://riffathmohaimen.setmore.com/" target="_blank" rel="noopener noreferrer" aria-label="Book a consultation" className="inline-flex items-center justify-center bg-white text-[#800000] hover:bg-white/90 rounded-full font-bold text-base px-10 h-12 hover:scale-105 transition-all duration-300 focus:outline-none focus-visible:outline-none focus-visible:ring-0 focus-visible:ring-offset-0">
+        <a href="https://calendly.com/riffatmohaimen" target="_blank" rel="noopener noreferrer" aria-label="Book a consultation" className="inline-flex items-center justify-center bg-white text-[#800000] hover:bg-white/90 rounded-full font-bold text-base px-10 h-12 hover:scale-105 transition-all duration-300 focus:outline-none focus-visible:outline-none focus-visible:ring-0 focus-visible:ring-offset-0">
           Book Consultation
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="w-5 h-5 ml-2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
         </a>

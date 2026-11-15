@@ -121,7 +121,7 @@ export function Navbar() {
               <span>+8801896060702-3</span>
             </a>
             <a
-              href="https://riffathmohaimen.setmore.com/"
+              href="https://calendly.com/riffatmohaimen"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Book a free consultation via Calendly"
@@ -213,7 +213,7 @@ export function Navbar() {
                   +8801896060702
                 </a>
                 <a
-                  href="https://riffathmohaimen.setmore.com/"
+                  href="https://calendly.com/riffatmohaimen"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Book a free consultation via Calendly"

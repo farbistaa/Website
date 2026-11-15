@@ -126,7 +126,7 @@ export function ServiceCarousel({ services }: ServiceCarouselProps) {
 
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 pt-4 border-t border-gray-100">
             <a
-              href="https://riffathmohaimen.setmore.com/"
+              href="https://calendly.com/riffatmohaimen"
               target="_blank"
               rel="noopener noreferrer"
               aria-label={`Book a consultation for ${svc.title}`}

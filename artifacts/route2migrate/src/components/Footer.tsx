@@ -27,7 +27,7 @@ const quickLinks = [
   { label: "Services", href: "/services" },
   { label: "Blog", href: "/blog" },
   { label: "Contact Us", href: "/contact" },
-  { label: "Book Consultation", href: "https://riffathmohaimen.setmore.com/", external: true },
+  { label: "Book Consultation", href: "https://calendly.com/riffatmohaimen", external: true },
 ];
 
 export function Footer() {

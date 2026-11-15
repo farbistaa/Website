@@ -15,7 +15,7 @@ export interface BlogPost {
   content: string;
 }
 
-const BOOKING_URL = "https://riffathmohaimen.setmore.com/";
+const BOOKING_URL = "https://calendly.com/riffatmohaimen";
 
 // Improvement #1: Fix DRY Violation - Centralize FAQ Data
 const faqData = [

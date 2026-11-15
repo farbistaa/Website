@@ -121,7 +121,7 @@ export default function BlogPage() {
                     </Button>
                   </Link>
                   <a
-                    href="https://riffathmohaimen.setmore.com/"
+                    href="https://calendly.com/riffatmohaimen"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Book a free consultation with RCIC Riffat H. Mohaimen"
@@ -307,7 +307,7 @@ export default function BlogPage() {
                   </p>
                 </div>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                  <a href="https://riffathmohaimen.setmore.com/" target="_blank" rel="noopener noreferrer" aria-label="Book a consultation">
+                  <a href="https://calendly.com/riffatmohaimen" target="_blank" rel="noopener noreferrer" aria-label="Book a consultation">
                     <Button size="lg" className="bg-white text-primary hover:bg-white/90 rounded-full font-bold text-base px-10 h-12 hover:scale-105 transition-all duration-300 focus:outline-none focus-visible:outline-none focus-visible:ring-0 focus-visible:ring-offset-0 w-full sm:w-auto">
                       Book Consultation <ArrowRight className="ml-2 h-5 w-5 inline" aria-hidden="true" />
                     </Button>

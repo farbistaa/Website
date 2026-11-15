@@ -652,7 +652,7 @@ const InternationalServiceCard = memo(function InternationalServiceCard({ svc }:
           View details
         </button>
         <a 
-          href="https://riffathmohaimen.setmore.com/" 
+          href="https://calendly.com/riffatmohaimen" 
           target="_blank" 
           rel="noopener noreferrer" 
           aria-label={`Book a consultation for ${svc.title}`} 
@@ -937,7 +937,7 @@ const PremiumCarousel3D = memo(function PremiumCarousel3D({ services, initialInd
                           View details
                         </button>
                         <motion.a
-                          href="https://riffathmohaimen.setmore.com/"
+                          href="https://calendly.com/riffatmohaimen"
                           target="_blank"
                           rel="noopener noreferrer"
                           className="inline-flex items-center gap-2 bg-white text-black px-3 sm:px-4 py-2 sm:py-2.5 rounded-full text-xs font-semibold hover:bg-white/90 transition-colors whitespace-nowrap"
@@ -1308,7 +1308,7 @@ export default function ServicesPage() {
                 <p className="text-white/55 text-sm sm:text-base leading-relaxed mb-8 sm:mb-10 max-w-xl mx-auto font-normal line-clamp-2">
                   Book a free consultation and RCIC Riffat H. Mohaimen will assess your full profile and recommend the highest-probability pathway — no obligation.
                 </p>
-                <a href="https://riffathmohaimen.setmore.com/" target="_blank" rel="noopener noreferrer" aria-label="Book a free consultation">
+                <a href="https://calendly.com/riffatmohaimen" target="_blank" rel="noopener noreferrer" aria-label="Book a free consultation">
                   <Button size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 sm:px-10 h-12 sm:h-14 text-sm font-semibold glow-primary hover:scale-105 transition-all duration-300">
                     Book Consultation <ArrowRight aria-hidden="true" />
                   </Button>

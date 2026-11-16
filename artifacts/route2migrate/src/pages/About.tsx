@@ -5,7 +5,7 @@ import { motion, useInView, type Variants } from "framer-motion";
 import {
   Award, CheckCircle, Shield, Users, Globe, Heart, ArrowRight,
   Star, Quote, Mail, GraduationCap, Briefcase, Building2, Scale, BadgeCheck,
-  Phone, Linkedin, Eye, Sparkles
+  Phone, Linkedin, Sparkles
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Navbar } from "@/components/Navbar";
@@ -13,9 +13,10 @@ import { Footer } from "@/components/Footer";
 import { AnimatedCounter } from "@/components/AnimatedCounter";
 import riffatPhoto from "@assets/Riffat.jpeg";
 import zubairPhoto from "@assets/Adel.jfif";
-import tamimPhoto from "@assets/Tamim.jfif";
 import farabiPhoto from "@assets/Foyaj Ahmmad Farabi.png";
 import juhayerPhoto from "@assets/SM Juhayer Alam.png";
+import capicLogo from "@assets/capic-logo-trimmed.png";
+import rcicLogo from "@assets/rcic-logo-trimmed.png";
 
 // Fix TS error: cast ease array as const so it satisfies Easing type
 const easeOut = { duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] as const };
@@ -333,13 +334,76 @@ export default function AboutPage() {
                   <div className="aspect-[3/4] rounded-3xl overflow-hidden shadow-2xl">
                     <img src={riffatPhoto} alt="Riffat H. Mohaimen, Owner and CEO, RCIC" className="w-full h-full object-cover object-top" />
                   </div>
-                  <div className="mt-5 p-5 bg-[#08080f] rounded-2xl">
-                    <div className="text-white font-serif font-bold text-xl mb-0.5">Riffat H. Mohaimen</div>
-                    <div className="text-primary text-sm font-medium mb-3"> Founder& CEO · Route 2 Migrate · RCIC License R710078</div>
-                    <div className="flex flex-wrap gap-2">
-                      {["CICC Member", "CAPIC Member", "IRCC Authorised Representative"].map((b) => (
-                        <span key={b} className="text-xs text-white/50 border border-white/10 px-3 py-1 rounded-full">{b}</span>
-                      ))}
+                  <div className="mt-5 relative rounded-2xl bg-gradient-to-b from-[#0d0d18] to-[#08080f] border border-white/[0.08] shadow-2xl">
+                    {/* Top accent line */}
+                    <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-primary/50 to-transparent" aria-hidden="true" />
+
+                    {/* Subtle corner glow (positioned inside so we don't need overflow-hidden) */}
+                    <div className="absolute top-0 right-0 w-32 h-32 bg-primary/10 rounded-full blur-2xl pointer-events-none" aria-hidden="true" />
+
+                    {/* Header */}
+                    <div className="relative px-6 pt-6 pb-5">
+                      <h3 className="font-serif font-bold text-white text-2xl tracking-tight mb-2 leading-tight">
+                        Riffat H. Mohaimen
+                      </h3>
+
+                      {/* Title and license on the same line */}
+                      <div className="flex flex-nowrap items-center gap-2.5 mb-5">
+                        <div className="w-1 h-4 bg-primary rounded-full shrink-0" aria-hidden="true" />
+                        <p className="text-primary text-xs font-medium tracking-wide whitespace-nowrap">
+                          Founder &amp; CEO · Route 2 Migrate · RCIC License R710078
+                        </p>
+                      </div>
+
+                      {/* Refined badges — all on one line */}
+                      <div className="flex flex-nowrap gap-1 justify-center">
+                        {["CICC Member", "CAPIC Member", "IRCC Authorised Representative"].map((b) => (
+                          <span
+                            key={b}
+                            className="inline-flex items-center gap-1 text-[9px] font-medium text-white/70 bg-white/[0.04] border border-white/10 px-2 py-0.5 rounded-full whitespace-nowrap"
+                          >
+                            <span className="w-0.5 h-0.5 rounded-full bg-primary shrink-0" aria-hidden="true" />
+                            {b}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+
+                    {/* Divider */}
+                    <div className="mx-6 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent" aria-hidden="true" />
+
+                    {/* Logo cards */}
+                    <div className="relative px-6 py-5">
+                      <div className="grid grid-cols-2 gap-3">
+                        <a
+                          href="https://www.capic.ca"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="group relative flex items-center justify-center rounded-xl bg-white border border-white/10 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/25 transition-all duration-300 hover:-translate-y-1 cursor-pointer h-16 sm:h-[68px] p-2"
+                          title="Canadian Association of Professional Immigration Consultants"
+                          aria-label="Visit CAPIC — Canadian Association of Professional Immigration Consultants"
+                        >
+                          <img
+                            src={capicLogo}
+                            alt="CAPIC"
+                            className="h-9 sm:h-11 w-auto object-contain max-w-full mx-auto"
+                          />
+                        </a>
+                        <a
+                          href="https://college-ic.ca/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="group relative flex items-center justify-center rounded-xl bg-white border border-white/10 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/25 transition-all duration-300 hover:-translate-y-1 cursor-pointer h-16 sm:h-[68px] p-2"
+                          title="College of Immigration and Citizenship Consultants"
+                          aria-label="Visit CICC — College of Immigration and Citizenship Consultants"
+                        >
+                          <img
+                            src={rcicLogo}
+                            alt="RCIC"
+                            className="h-9 sm:h-11 w-auto object-contain max-w-full mx-auto"
+                          />
+                        </a>
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -486,7 +550,7 @@ export default function AboutPage() {
                         <span className="w-6 h-6 rounded-full bg-primary/8 flex items-center justify-center shrink-0 group-hover/link:bg-primary group-hover/link:text-white transition-all">
                           <WhatsAppIcon className="h-3 w-3" />
                         </span>
-                        {member.phone}
+                        {member.whatsapp}
                       </a>
                       <a href={`mailto:${member.email}`} className="flex items-center gap-2.5 text-xs text-muted-foreground hover:text-primary transition-colors group/link" aria-label={`Email ${member.name}`}>
                         <span className="w-6 h-6 rounded-full bg-primary/8 flex items-center justify-center shrink-0 group-hover/link:bg-primary group-hover/link:text-white transition-all">

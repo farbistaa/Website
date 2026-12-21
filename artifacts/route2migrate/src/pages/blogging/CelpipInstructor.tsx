@@ -850,7 +850,7 @@ export default function CelpipInstructorPage() {
               <div className="flex flex-wrap items-center gap-2 mb-5">
                 <span className="inline-flex items-center gap-1.5 text-xs font-medium text-white/70 bg-white/[0.04] border border-white/10 px-3 py-1.5 rounded-full">
                   <Clock className="h-3 w-3 text-white shrink-0" aria-hidden="true" />
-                  Eastern Time (ET) — Toronto
+                  Eastern Time (EST) — Toronto
                 </span>
                 <span className="inline-flex items-center gap-1.5 text-xs font-medium text-white/70 bg-white/[0.04] border border-white/10 px-3 py-1.5 rounded-full">
                   <span className="w-1.5 h-1.5 rounded-full bg-white shrink-0" aria-hidden="true" />

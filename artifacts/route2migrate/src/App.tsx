@@ -28,6 +28,9 @@ import LanguageTestPrep from "@/pages/blogging/LanguageCourse";
 import BusinessMigration from "@/pages/blogging/BusinessMigration";
 import ECA from "@/pages/blogging/ECA"
 import Sponsorship from "@/pages/blogging/Sponsorship";
+import CELPIP from "@/pages/blogging/CELPIP";
+import CelpipInstructor from "@/pages/blogging/CelpipInstructor";
+
 
 
 const queryClient = new QueryClient();
@@ -56,6 +59,8 @@ function Router() {
       <Route path="/application-review" component={Application} />
       <Route path="/eca" component={ECA} />
       <Route path="/family-sponsorship" component={Sponsorship} />
+      <Route path="/celpip" component={CELPIP} />
+      <Route path="/celpip/instructor/:slug" component={CelpipInstructor} />
       <Route component={NotFound} />
     </Switch>
   );

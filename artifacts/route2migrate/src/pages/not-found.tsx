@@ -1,6 +1,7 @@
 "use client";
 import { useState, useEffect } from "react";
 import { AlertCircle, Wrench, Cpu, GitBranch } from "lucide-react";
+import { Navbar } from "@/components/Navbar";
 
 // 52 lines of mocked code demonstrating the maintenance fix
 const codeString = `// 🚨 404 Page Under Maintenance
@@ -221,4 +222,5 @@ export default function NotFound() {
       </div>
     </div>
   );
+  
 }

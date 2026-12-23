@@ -5,7 +5,7 @@ import { Link } from "wouter";
 import { motion, useInView, MotionConfig, type Variants } from "framer-motion";
 import { Helmet } from "react-helmet-async";
 import {
-  ArrowRight, BookOpen, CalendarDays, CheckCircle, ChevronDown, Clock, ExternalLink,
+  ArrowRight, BookOpen, CalendarDays, CheckCircle, ChevronDown, ClipboardList, Clock, ExternalLink,
   Globe, GraduationCap, Headphones, Layers, MessageSquare, Mic, Monitor, PenLine, Phone, Quote,
   ShieldCheck, Sparkles, Target, Timer, Users
 } from "lucide-react";
@@ -186,6 +186,7 @@ const heroStats = [
 const heroBadges = [
   "8 Live Online Classes",
   "16 Hours of Training",
+  "4-Week Structured Curriculum",
   "2 Full-Length Mock Tests",
   "Study Material Included",
   "Personalized Feedback",
@@ -373,6 +374,155 @@ const courseModules = [
   },
 ];
 
+// 4-week, 8-class CELPIP-General Course Outline — course overview facts.
+const outlineOverview = [
+  { custom: "4 Weeks", label: "Duration — 8 classes total, 2 classes per week" },
+  { custom: "90–120 min", label: "Suggested length of every live session" },
+  { custom: "L·R·W·S", label: "Listening, Reading, Writing and Speaking" },
+  { custom: "Week 4", label: "Mini-mock, full-length mock & test-day readiness" },
+];
+
+interface OutlineClass {
+  num: string;
+  title: string;
+  parts: string[];
+  focus: string;
+  homework: string;
+}
+
+interface OutlineWeek {
+  num: string;
+  week: string;
+  theme: string;
+  chips: string[];
+  classes: OutlineClass[];
+}
+
+// 4-week, 8-class CELPIP-General Course Outline — week-by-week syllabus.
+const courseOutline: OutlineWeek[] = [
+  {
+    num: "01",
+    week: "Week 1",
+    theme: "Foundations & Receptive Basics",
+    chips: ["2 Live Classes", "90–120 Minutes Each", "Listening · Reading · Writing"],
+    classes: [
+      {
+        num: "Class 1",
+        title: "Orientation & Listening (Parts 1–3)",
+        parts: [
+          "Part 1: Problem Solving",
+          "Part 2: Daily Life Conversation",
+          "Part 3: Information",
+        ],
+        focus: "Test interface (timers, spellcheck, word counter), CLB equivalencies, active note-taking with symbols & abbreviations, main ideas on a single listen",
+        homework: "Complete baseline diagnostic test at home (Listening / Reading focus)",
+      },
+      {
+        num: "Class 2",
+        title: "Reading (Parts 1–2) & Writing Task 1",
+        parts: [
+          "Part 1: Correspondence",
+          "Part 2: Apply a Diagram",
+          "Writing Task 1: Email (27 min; 150–200 words)",
+        ],
+        focus: "Skimming for gist, scanning for keywords, tone control (formal / semi-formal / informal), bullet-point expansion, clear openings & closings",
+        homework: "Write 1 timed formal email; complete 1 Reading Part 1–2 set",
+      },
+    ],
+  },
+  {
+    num: "02",
+    week: "Week 2",
+    theme: "Advanced Receptive & Core Productive",
+    chips: ["2 Live Classes", "90–120 Minutes Each", "Listening · Speaking · Reading · Writing"],
+    classes: [
+      {
+        num: "Class 3",
+        title: "Listening (Parts 4–6) & Speaking (Tasks 1–2)",
+        parts: [
+          "Part 4: News Item",
+          "Part 5: Discussion (video)",
+          "Part 6: Viewpoints",
+          "Task 1: Giving Advice (30s prep / 90s speak)",
+          "Task 2: Personal Experience (30s prep / 60s speak)",
+        ],
+        focus: "Identifying speaker tone, attitude, distractors and paraphrases; understanding the 4 Speaking scoring dimensions",
+        homework: "Record audio for Speaking Tasks 1 & 2; self-check for fillers (\"um\", \"uh\") and pacing",
+      },
+      {
+        num: "Class 4",
+        title: "Reading (Parts 3–4) & Writing Task 2",
+        parts: [
+          "Part 3: Reading for Information",
+          "Part 4: Reading for Viewpoints",
+          "Writing Task 2: Survey Response (26 min; 150–200 words)",
+        ],
+        focus: "Matching statements to paragraphs, spotting author/reader opinions and inference; PEEL paragraph structure and transition words",
+        homework: "Complete 1 timed Survey Response; complete 1 Reading Part 3–4 set",
+      },
+    ],
+  },
+  {
+    num: "03",
+    week: "Week 3",
+    theme: "Complex Speaking & Accuracy",
+    chips: ["2 Live Classes", "90–120 Minutes Each", "Speaking · Writing"],
+    classes: [
+      {
+        num: "Class 5",
+        title: "Speaking (Tasks 3–5)",
+        parts: [
+          "Task 3: Describing a Scene",
+          "Task 4: Making Predictions",
+          "Task 5: Comparing & Persuading",
+        ],
+        focus: "Prepositions of place, present continuous, speculation language (likely / might / appears to), 60s prep note frameworks, contrasting two options",
+        homework: "Record 2 practice rounds of Task 5; submit Writing Task 1 + 2 set for grading",
+      },
+      {
+        num: "Class 6",
+        title: "Speaking (Tasks 6–8) & Writing Clinic",
+        parts: [
+          "Task 6: Difficult Situation",
+          "Task 7: Expressing Opinions",
+          "Task 8: Unusual Situation",
+        ],
+        focus: "Diplomatic, polite phrasing, a clear thesis with 2 developed reasons, spatial flow; fixing common errors (subject–verb agreement, comma splices, tone, word count)",
+        homework: "Review personal error log; prepare for Week 4 Mock Exam",
+      },
+    ],
+  },
+  {
+    num: "04",
+    week: "Week 4",
+    theme: "Endurance & Test-Day Readiness",
+    chips: ["2 Live Classes", "90–120 Minutes Each", "All 4 Modules · Mock Exams"],
+    classes: [
+      {
+        num: "Class 7",
+        title: "Timed Mini-Mock & Error Analysis",
+        parts: [
+          "Listening (Parts 4–6)",
+          "Reading (Parts 3–4)",
+          "Writing (Task 1 or 2)",
+          "Speaking (4 random tasks)",
+        ],
+        focus: "Real-time pacing under strict limits, debriefing timing bottlenecks, distractor traps and rubric alignment",
+        homework: "Complete 1 full-length, uninterrupted mock exam under test-day conditions",
+      },
+      {
+        num: "Class 8",
+        title: "Mock Review & Final Polishing",
+        parts: [
+          "All 4 Modules",
+        ],
+        focus: "Analyzing mock results, fixing recurring personal errors, freeze-recovery strategies for Speaking, test-day logistics & ID prep",
+        homework: "Rest protocol and light review before exam day",
+      },
+    ],
+  },
+];
+
 interface InstructorCard {
   slug: string;
   name: string;
@@ -388,13 +538,13 @@ const instructors: InstructorCard[] = [
     name: "Jasmine Rahman",
     role: "Lead CELPIP Instructor",
     avatar: jasmineAvatar,
-    tagline: "University English professor with 20+ years across Canada, the UK, Saudi Arabia and Bangladesh — specialist in communication courses, ELL/EAP instruction and exam preparation.",
+    tagline: "Equity-centered educator and language instructor with 20+ years across Canada, Saudi Arabia and Bangladesh — CELPIP-General specialist aligned to CLB scoring rubrics, post-secondary English professor and mentor to 300+ new teachers.",
     badges: [
       "CELPIP Certified Instructor",
       "M.Ed. — Athabasca University",
       "CELTA — University of Cambridge",
+      "IELTS Marker & Invigilator",
       "20+ Years Teaching",
-      "Professor, English — Centennial College",
     ],
   },
   {
@@ -650,12 +800,12 @@ export default function CelpipPage() {
               <table className="w-full min-w-[900px] border-collapse text-left">
                 <caption className="sr-only">CELPIP compared with IELTS, TOEFL and PTE Core for Canadian immigration purposes</caption>
                 <thead>
-                  <tr className="bg-[#08080f] text-white">
-                    <th scope="col" className="px-5 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-white/50">What Matters for Canada</th>
-                    <th scope="col" className="px-5 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#fca5a5]">CELPIP</th>
-                    <th scope="col" className="px-5 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-white/50">IELTS</th>
-                    <th scope="col" className="px-5 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-white/50">TOEFL</th>
-                    <th scope="col" className="px-5 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-white/50">PTE Core</th>
+                  <tr className="bg-gradient-to-r from-[#3b0a0a] via-[#7f1d1d] to-[#3b0a0a] text-white border-b border-white/10">
+                    <th scope="col" className="px-5 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#f0d9d9]">What Matters for Canada</th>
+                    <th scope="col" className="px-5 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#ffc9c9]">CELPIP</th>
+                    <th scope="col" className="px-5 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#f0d9d9]">IELTS</th>
+                    <th scope="col" className="px-5 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#f0d9d9]">TOEFL</th>
+                    <th scope="col" className="px-5 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#f0d9d9]">PTE Core</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -927,6 +1077,132 @@ export default function CelpipPage() {
                   See the Weekly Class Schedule <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
                 </Button>
               </a>
+            </motion.div>
+          </Section>
+        </div>
+      </section>
+
+      <section id="outline" className="py-28 bg-white border-t border-border relative overflow-hidden" aria-labelledby="outline-heading">
+        <div className="absolute inset-0 pointer-events-none" aria-hidden="true">
+          <div className="absolute bottom-0 left-1/4 w-[450px] h-[450px] bg-primary/6 rounded-full blur-[110px]" />
+        </div>
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <Section>
+            <motion.div variants={fadeUp} className="text-center max-w-2xl mx-auto mb-12">
+              <span className="inline-flex items-center gap-2 text-xs font-semibold text-primary uppercase tracking-[0.2em] mb-4">
+                <BookOpen className="h-4 w-4" aria-hidden="true" />
+                Course Outline
+              </span>
+              <h2 id="outline-heading" className="text-4xl sm:text-5xl font-serif font-bold text-foreground mb-4 leading-tight">
+                <TypeEffect text="4 Weeks. 8 Classes. Exam Ready." />
+              </h2>
+              <p className="text-muted-foreground leading-relaxed">
+                Every class in our 4-week CELPIP-General curriculum is mapped in advance — training the
+                computer-delivered format, CLB scoring rubrics, time management and high-scoring strategies across
+                Listening, Reading, Writing and Speaking. See exactly what each class covers, the core strategies
+                you will practise and the homework in between.
+              </p>
+            </motion.div>
+
+            <motion.div variants={stagger} className="grid grid-cols-2 lg:grid-cols-4 gap-4 max-w-4xl mx-auto mb-12">
+              {outlineOverview.map((s) => (
+                <motion.div key={s.label} variants={scaleUp} className="bg-background rounded-2xl p-5 border border-border hover:border-primary/25 hover:shadow-lg hover:shadow-primary/5 transition-all duration-300 text-center">
+                  <div className="text-2xl font-serif font-bold text-primary mb-1">{s.custom}</div>
+                  <div className="text-muted-foreground text-xs leading-snug">{s.label}</div>
+                </motion.div>
+              ))}
+            </motion.div>
+
+            <motion.div variants={stagger} className="space-y-6 max-w-5xl mx-auto">
+              {courseOutline.map((week) => (
+                <motion.div key={week.num} variants={fadeUp} className="relative bg-background rounded-3xl border border-border overflow-hidden hover:border-primary/25 hover:shadow-xl hover:shadow-primary/5 transition-all duration-300">
+                  <span
+                    aria-hidden="true"
+                    className="pointer-events-none select-none absolute top-2 right-5 font-serif font-bold text-[64px] leading-none text-primary/[0.07]"
+                  >
+                    {week.num}
+                  </span>
+
+                  <div className="relative px-6 sm:px-8 pt-6 pb-5">
+                    <div className="flex flex-wrap items-center gap-x-3 gap-y-2 mb-2.5">
+                      <span className="inline-flex items-center text-xs font-bold text-white bg-gradient-to-r from-[#800000] to-[#3b0a0a] px-4 py-1.5 rounded-full shadow-md">
+                        {week.week}
+                      </span>
+                      <h3 className="font-serif font-bold text-foreground text-xl sm:text-2xl">{week.theme}</h3>
+                    </div>
+                    <div className="flex flex-wrap gap-1.5">
+                      {week.chips.map((chip) => (
+                        <span key={chip} className="inline-flex items-center gap-1.5 text-[10px] font-medium text-muted-foreground bg-white border border-border px-2.5 py-1 rounded-full whitespace-nowrap">
+                          <span className="w-1 h-1 rounded-full bg-primary shrink-0" aria-hidden="true" />
+                          {chip}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div className="mx-6 sm:mx-8 h-px bg-gradient-to-r from-transparent via-border to-transparent" aria-hidden="true" />
+
+                  <div className="px-6 sm:px-8 py-6 grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+                    {week.classes.map((cls) => (
+                      <div key={cls.num} className="bg-white rounded-2xl border border-border/60 p-5 sm:p-6 flex flex-col">
+                        <div className="flex flex-wrap items-center gap-2 mb-3">
+                          <span className="text-[10px] font-bold uppercase tracking-[0.15em] text-white bg-primary px-3 py-1 rounded-full">
+                            {cls.num}
+                          </span>
+                          <span className="inline-flex items-center gap-1 text-[10px] font-medium text-muted-foreground bg-background border border-border px-2 py-0.5 rounded-full">
+                            <Clock className="h-3 w-3 text-primary shrink-0" aria-hidden="true" />
+                            90–120 min
+                          </span>
+                        </div>
+                        <h4 className="font-serif font-bold text-foreground text-lg leading-snug mb-3">{cls.title}</h4>
+                        <ul className="space-y-2 mb-4">
+                          {cls.parts.map((part) => (
+                            <li key={part} className="flex items-start gap-2.5">
+                              <span className="w-5 h-5 rounded-full bg-primary/10 flex items-center justify-center shrink-0 mt-0.5">
+                                <CheckCircle className="h-3.5 w-3.5 text-primary" aria-hidden="true" />
+                              </span>
+                              <span className="text-sm text-muted-foreground leading-relaxed">{part}</span>
+                            </li>
+                          ))}
+                        </ul>
+                        <div className="mt-auto space-y-3">
+                          <div className="rounded-xl bg-primary/[0.04] border border-primary/10 p-4">
+                            <p className="text-[10px] font-bold uppercase tracking-[0.15em] text-primary mb-1.5">Core Strategies &amp; Focus</p>
+                            <p className="text-sm text-muted-foreground leading-relaxed">{cls.focus}</p>
+                          </div>
+                          <div className="flex items-start gap-2.5 rounded-xl bg-background border border-border p-4">
+                            <ClipboardList className="h-4 w-4 text-primary mt-0.5 shrink-0" aria-hidden="true" />
+                            <div>
+                              <p className="text-[10px] font-bold uppercase tracking-[0.15em] text-foreground/70 mb-1">Homework / Assignment</p>
+                              <p className="text-sm text-muted-foreground leading-relaxed">{cls.homework}</p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </motion.div>
+              ))}
+            </motion.div>
+
+            <motion.div variants={fadeUp} className="text-center mt-12">
+              <p className="text-muted-foreground text-sm leading-relaxed max-w-2xl mx-auto mb-6">
+                Homework between classes and personalized feedback on every graded task keep the momentum going
+                between live sessions — by the end of Week 4 you will have trained every question type and sat a
+                full-length mock under real test-day conditions.
+              </p>
+              <div className="flex flex-wrap gap-3 justify-center">
+                <a href={REGISTRATION_URL} target="_blank" rel="noopener noreferrer" aria-label="Reserve your slot in the CELPIP prep course (opens in a new tab)" className={focusLight}>
+                  <Button className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 h-11 font-semibold glow-primary-sm transition-all duration-300">
+                    Reserve Your Slot <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
+                  </Button>
+                </a>
+                <a href="#schedule" aria-label="Jump to the weekly class schedule" className={focusLight}>
+                  <Button variant="outline" className="rounded-full px-8 h-11 font-semibold border-gray-300 text-foreground hover:bg-gray-50">
+                    See the Weekly Class Schedule
+                  </Button>
+                </a>
+              </div>
             </motion.div>
           </Section>
         </div>

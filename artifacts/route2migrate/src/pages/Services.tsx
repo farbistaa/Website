@@ -8,7 +8,7 @@ import { useLocation } from "wouter";
 import {
   Globe, MapPin, GraduationCap, Briefcase, Heart, Home as HomeIcon,
   Building2, FileText, ArrowRight, CheckCircle, Shield, BadgeCheck,
-  Languages, Plane, ChevronRight, ChevronLeft, CreditCard, Clock, 
+  Languages, Plane, ChevronRight, ChevronLeft, CreditCard, Clock,
   Users, Wallet, BookOpen, MessagesSquare, Award, Target, Lock
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
@@ -195,7 +195,7 @@ const canadaServices: CanadaService[] = [
     desc: "Higher language scores directly boost your CRS ranking. Our structured prep courses for CELPIP and CAEL cover all modules with expert feedback and full practice tests.",
     points: ["CELPIP General Test — all four modules", "CAEL CE — academic English preparation", "Practice tests with targeted expert feedback", "Score improvement strategies & exam techniques", "Test registration & scheduling guidance"],
     image: CELPIPImg,
-    slug: "language-course"
+    slug: "celpip"
   },
   {
     icon: FileText,
@@ -433,65 +433,65 @@ const schengenServices: SchengenService[] = [
 
 // Updated Highlights: Complete paragraphs and 12 total reasons
 const highlights: Highlight[] = [
-  { 
-    icon: Shield, 
-    title: "RCIC Licensed — Not Just an Agent", 
-    desc: "Riffat holds RCIC license R710078, regulated by the CICC. Legal protection and accountability every step of the way, ensuring ethical and professional service." 
+  {
+    icon: Shield,
+    title: "RCIC Licensed — Not Just an Agent",
+    desc: "Riffat holds RCIC license R710078, regulated by the CICC. Legal protection and accountability every step of the way, ensuring ethical and professional service."
   },
-  { 
-    icon: Globe, 
-    title: "Dual US + Canadian Expertise", 
-    desc: "With 6 years of direct experience at the US Consulate in Dhaka and 3+ years at leading Canadian immigration law firms, we provide a global perspective that few consultants possess." 
+  {
+    icon: Globe,
+    title: "Dual US + Canadian Expertise",
+    desc: "With 6 years of direct experience at the US Consulate in Dhaka and 3+ years at leading Canadian immigration law firms, we provide a global perspective that few consultants possess."
   },
-  { 
-    icon: BadgeCheck, 
-    title: "End-to-End Service", 
-    desc: "From language test prep and ECA to final application filing — we handle everything under one roof so nothing falls through the cracks during your immigration journey." 
+  {
+    icon: BadgeCheck,
+    title: "End-to-End Service",
+    desc: "From language test prep and ECA to final application filing — we handle everything under one roof so nothing falls through the cracks during your immigration journey."
   },
-  { 
-    icon: Clock, 
-    title: "Timely & Fast Processing", 
-    desc: "We strictly ensure rapid document preparation and swift submissions to minimize delays, maximizing your chances within tight immigration draw cycles and quotas." 
+  {
+    icon: Clock,
+    title: "Timely & Fast Processing",
+    desc: "We strictly ensure rapid document preparation and swift submissions to minimize delays, maximizing your chances within tight immigration draw cycles and quotas."
   },
-  { 
-    icon: Users, 
-    title: "Client-Centric Approach", 
-    desc: "Your goals are our priority. We listen, understand, and tailor our strategy to your specific background, ensuring a personalized experience rather than a one-size-fits-all service." 
+  {
+    icon: Users,
+    title: "Client-Centric Approach",
+    desc: "Your goals are our priority. We listen, understand, and tailor our strategy to your specific background, ensuring a personalized experience rather than a one-size-fits-all service."
   },
-  { 
-    icon: Wallet, 
-    title: "Transparent Pricing", 
-    desc: "No hidden fees or surprise charges. Our consultation and service charges are clearly outlined upfront, allowing you to plan your immigration budget with confidence." 
+  {
+    icon: Wallet,
+    title: "Transparent Pricing",
+    desc: "No hidden fees or surprise charges. Our consultation and service charges are clearly outlined upfront, allowing you to plan your immigration budget with confidence."
   },
-  { 
-    icon: BookOpen, 
-    title: "Up-to-Date Immigration Knowledge", 
-    desc: "Immigration laws change constantly. We continuously monitor IRCC updates and international visa policies to adapt your strategy in real-time and keep you ahead." 
+  {
+    icon: BookOpen,
+    title: "Up-to-Date Immigration Knowledge",
+    desc: "Immigration laws change constantly. We continuously monitor IRCC updates and international visa policies to adapt your strategy in real-time and keep you ahead."
   },
-  { 
-    icon: MessagesSquare, 
-    title: "Dedicated Support System", 
-    desc: "You are never left in the dark. We provide regular updates on your application status and remain readily available to answer any questions or concerns throughout the process." 
+  {
+    icon: MessagesSquare,
+    title: "Dedicated Support System",
+    desc: "You are never left in the dark. We provide regular updates on your application status and remain readily available to answer any questions or concerns throughout the process."
   },
-  { 
-    icon: FileText, 
-    title: "Meticulous Documentation", 
-    desc: "A single error can lead to rejection. We ensure rigorous cross-checking of every form and document to present a flawless, compelling case to the immigration officers." 
+  {
+    icon: FileText,
+    title: "Meticulous Documentation",
+    desc: "A single error can lead to rejection. We ensure rigorous cross-checking of every form and document to present a flawless, compelling case to the immigration officers."
   },
-  { 
-    icon: Award, 
-    title: "Proven High Success Rate", 
-    desc: "Backed by a 95% approval rate and over 500 successful applications, our results speak for themselves. We have a proven track record of turning complex cases into approvals." 
+  {
+    icon: Award,
+    title: "Proven High Success Rate",
+    desc: "Backed by a 95% approval rate and over 500 successful applications, our results speak for themselves. We have a proven track record of turning complex cases into approvals."
   },
-  { 
-    icon: Target, 
-    title: "Strategic Application Roadmaps", 
-    desc: "We don't just file forms; we craft personalized roadmaps. Whether it's transitioning from a study permit to PR or navigating multiple provincial streams, we map out the optimal path." 
+  {
+    icon: Target,
+    title: "Strategic Application Roadmaps",
+    desc: "We don't just file forms; we craft personalized roadmaps. Whether it's transitioning from a study permit to PR or navigating multiple provincial streams, we map out the optimal path."
   },
-  { 
-    icon: Lock, 
-    title: "Confidential & Secure Process", 
-    desc: "Your personal data is handled with the utmost security and discretion. We strictly adhere to privacy regulations, ensuring your sensitive information is fully protected from start to finish." 
+  {
+    icon: Lock,
+    title: "Confidential & Secure Process",
+    desc: "Your personal data is handled with the utmost security and discretion. We strictly adhere to privacy regulations, ensuring your sensitive information is fully protected from start to finish."
   },
 ];
 
@@ -535,6 +535,19 @@ function preloadImage(src: string, priority: "high" | "low" = "low") {
   img.onload = mark;                 // fallback: fetched
   img.decode?.().then(mark, mark);   // preferred: fetched + decoded off-thread
   img.src = src;
+}
+
+// ── SPA navigation helper ──
+// wouter's navigate() swaps the route but leaves the window at its current
+// scroll offset, so users landed at a "random" mid-page position (e.g.
+// partway down the CELPIP page) instead of the top. navigateToTop resets the
+// scroll immediately and again on the next frame — covering the case where
+// the destination page commits after the current task — so every internal
+// redirect opens at the very top of the destination page.
+function navigateToTop(path: string, navigate: (to: string) => void) {
+  navigate(path);
+  window.scrollTo(0, 0);
+  requestAnimationFrame(() => window.scrollTo(0, 0));
 }
 
 // ── Utility & Hooks ──
@@ -645,17 +658,17 @@ const InternationalServiceCard = memo(function InternationalServiceCard({ svc }:
       </ul>
       <div className="mt-auto flex flex-col sm:flex-row items-stretch gap-3">
         {/* FIX: Navigating to /blog/ for international services */}
-        <button 
-          onClick={() => svc.slug && navigate(`/blog/${svc.slug}`)}
+        <button
+          onClick={() => svc.slug && navigateToTop(`/blog/${svc.slug}`, navigate)}
           className="sm:flex-1 bg-transparent hover:bg-gray-100 text-foreground border border-gray-200 hover:border-gray-300 rounded-xl py-3 px-4 text-sm font-semibold transition-all duration-300 flex items-center justify-center gap-2 whitespace-nowrap"
         >
           View details
         </button>
-        <a 
-          href="https://calendly.com/riffatmohaimen" 
-          target="_blank" 
-          rel="noopener noreferrer" 
-          aria-label={`Book a consultation for ${svc.title}`} 
+        <a
+          href="https://calendly.com/riffatmohaimen"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`Book a consultation for ${svc.title}`}
           className="sm:flex-1 bg-primary/10 hover:bg-primary text-primary hover:text-white border border-primary/20 hover:border-primary rounded-xl py-3 px-4 text-sm font-semibold transition-all duration-300 flex items-center justify-center gap-2 whitespace-nowrap"
         >
           Book Consultation <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -671,15 +684,17 @@ const CompactServiceCard = memo(function CompactServiceCard({ svc }: { svc: Cana
   const Icon = svc.icon;
   const isCanadaService = 'color' in svc;
   const colorClass = isCanadaService ? (svc as CanadaService).color : (svc as IntlService).badgeBg;
-  
+
   return (
     <motion.div variants={fadeUp}>
-      <div 
+      <div
         onClick={() => {
           if (!svc.slug) return;
           // FIX: Canada services use dedicated routes, Intl services use /blog/ route
           const path = isCanadaService ? `/${svc.slug}` : `/blog/${svc.slug}`;
-          navigate(path);
+          // FIX: reset scroll so route changes (e.g. /celpip) open at the top of
+          // the destination page instead of a random mid-page section
+          navigateToTop(path, navigate);
         }}
         className="group bg-white hover:bg-gray-50 border border-gray-100 hover:border-primary/20 hover:shadow-lg hover:shadow-primary/5 rounded-2xl p-4 sm:p-5 cursor-pointer transition-all duration-300 hover:-translate-y-0.5 h-full flex flex-col"
       >
@@ -689,7 +704,7 @@ const CompactServiceCard = memo(function CompactServiceCard({ svc }: { svc: Cana
         <h3 className="font-serif font-bold text-foreground text-sm mb-1.5 group-hover:text-primary transition-colors leading-snug">{svc.title}</h3>
         <p className="text-muted-foreground text-xs leading-relaxed font-normal line-clamp-2">{svc.short}</p>
         <div className="mt-auto pt-3 flex items-center gap-1 text-primary text-xs opacity-0 group-hover:opacity-100 transition-opacity font-medium">
-          Book Consultation <ArrowRight className="h-3 w-3" aria-hidden="true" />
+          Learn More <ArrowRight className="h-3 w-3" aria-hidden="true" />
         </div>
       </div>
     </motion.div>
@@ -871,9 +886,9 @@ const PremiumCarousel3D = memo(function PremiumCarousel3D({ services, initialInd
       aria-label="Services carousel"
     >
       <div className="relative flex items-center justify-center w-full" style={{ perspective: 1200 }}>
-        <div 
-          className="relative" 
-          style={{ width: cardW, height: cardH }} 
+        <div
+          className="relative"
+          style={{ width: cardW, height: cardH }}
           onPointerDown={onDown}
           onPointerMove={onMove}
           onPointerUp={endDrag}
@@ -891,10 +906,10 @@ const PremiumCarousel3D = memo(function PremiumCarousel3D({ services, initialInd
                 ref={(el) => { cardRefs.current[index] = el; }}
                 className="absolute top-1/2 left-1/2"
                 style={{
-                  width: cardW, 
-                  height: cardH, 
-                  marginTop: -cardH / 2, 
-                  marginLeft: -cardW / 2, 
+                  width: cardW,
+                  height: cardH,
+                  marginTop: -cardH / 2,
+                  marginLeft: -cardW / 2,
                   zIndex: 30 - abs * 10,
                   // translate3d/scale3d hint the GPU compositor; no
                   // `preserve-3d` (no 3D children — it only forced expensive
@@ -911,7 +926,7 @@ const PremiumCarousel3D = memo(function PremiumCarousel3D({ services, initialInd
                 onClick={() => {
                   // Suppress the click that follows a drag gesture.
                   if (movedRef.current) { movedRef.current = false; return; }
-                  if (active && service.slug) navigate(`/${service.slug}`);
+                  if (active && service.slug) navigateToTop(`/${service.slug}`, navigate);
                 }}
               >
                 <div className={`relative w-full h-full rounded-3xl overflow-hidden shadow-2xl border border-white/10 bg-black ${active ? "group" : ""}`}>
@@ -923,7 +938,7 @@ const PremiumCarousel3D = memo(function PremiumCarousel3D({ services, initialInd
                     <h3 className="text-xl sm:text-2xl md:text-3xl font-serif font-bold mb-2 drop-shadow-lg">{service.title}</h3>
                     <p className="text-xs sm:text-sm text-white/80 font-light leading-relaxed line-clamp-2 drop-shadow-md mb-4 sm:mb-5">{service.desc}</p>
                     {active && (
-                      <motion.div 
+                      <motion.div
                         className="flex items-center justify-center gap-2 sm:gap-3 w-full flex-nowrap"
                         initial={{ opacity: 0, y: 10 }}
                         animate={{ opacity: 1, y: 0 }}
@@ -931,7 +946,7 @@ const PremiumCarousel3D = memo(function PremiumCarousel3D({ services, initialInd
                         onClick={(e) => e.stopPropagation()}
                       >
                         <button
-                          onClick={() => service.slug && navigate(`/${service.slug}`)}
+                          onClick={() => service.slug && navigateToTop(`/${service.slug}`, navigate)}
                           className="inline-flex items-center gap-2 bg-transparent text-white border border-white/50 hover:bg-white/10 px-3 sm:px-4 py-2 sm:py-2.5 rounded-full text-xs font-semibold transition-colors whitespace-nowrap"
                         >
                           View details

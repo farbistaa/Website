@@ -66,7 +66,7 @@ Immigration, Refugees and Citizenship Canada (IRCC) uses the Canadian Language B
 For Canadian immigration, you must choose between IRCC-approved English tests. Neither is "easier" than the other, but they suit different skill sets.
 
 * **IELTS General Training:** A globally recognized test. It features a face-to-face speaking interview with a human examiner. If you prefer conversational speaking and handwritten exams (if paper-based), IELTS is the traditional choice. It is also the only test currently accepted for the Student Direct Stream (SDS).
-* **CELPIP General:** A 100% computer-delivered test designed specifically for Canadian immigration. It uses North American accents and contexts. The speaking component requires you to record your answers into a microphone. If you type fast and are comfortable with a completely digital environment, CELPIP might be your best bet.
+* **CELPIP General:** A 100% computer-delivered test designed specifically for Canadian immigration. It uses North American accents and contexts. The speaking component requires you to record your answers into a microphone. If you type fast and are comfortable with a completely digital environment, CELPIP might be your best bet. Want the full picture? Explore our dedicated <a href="/celpip" className="text-[#800000] font-semibold hover:underline">CELPIP Preparation Course</a> — the complete 4-week, 8-class syllabus, instructor profiles and live class schedule in one place.
 
 ## Which Test Should You Take for Immigration?
 
@@ -236,6 +236,10 @@ As an official CELPIP partner, we specialize in computer-delivered test prep tai
         <span>Ideal for Express Entry & PNP applications</span>
       </li>
     </ul>
+    <a href="/celpip" className="inline-flex items-center justify-center gap-2 whitespace-nowrap mt-5 self-start bg-[#800000] text-white px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-[#600000] transition-colors shadow-sm">
+      View Full CELPIP Course
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="w-4 h-4"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+    </a>
   </div>
 
   <div className="relative flex flex-col rounded-2xl border border-gray-200 bg-white p-6 hover:border-[#800000]/40 hover:shadow-md transition-all duration-300 pt-12">
@@ -282,6 +286,184 @@ As an official CELPIP partner, we specialize in computer-delivered test prep tai
   </div>
 </div>
 
+## Inside Our 4-Week, 8-Class CELPIP Course
+
+So what actually happens inside the course? Every batch runs for four weeks with eight live online classes — two classes per week, 90–120 minutes each — covering Listening, Reading, Writing and Speaking in the exact order the CELPIP-General exam tests them, before finishing with full-length mock exams and test-day readiness coaching. The syllabus below is the same one you will find on our dedicated <a href="/celpip" className="text-[#800000] font-semibold hover:underline">CELPIP Preparation Course</a> page.
+
+<div className="grid grid-cols-2 md:grid-cols-4 gap-4 my-10 not-prose">
+  <div className="flex flex-col items-center text-center p-5 bg-white rounded-xl border border-gray-200 hover:border-[#800000]/40 hover:shadow-md transition-all duration-300">
+    <span className="text-2xl font-serif font-bold text-[#800000] m-0">4 Weeks</span>
+    <p className="text-xs text-gray-600 leading-relaxed m-0 mt-1">Duration — 8 classes total, 2 classes per week</p>
+  </div>
+  <div className="flex flex-col items-center text-center p-5 bg-white rounded-xl border border-gray-200 hover:border-[#800000]/40 hover:shadow-md transition-all duration-300">
+    <span className="text-2xl font-serif font-bold text-[#800000] m-0">90–120 min</span>
+    <p className="text-xs text-gray-600 leading-relaxed m-0 mt-1">Suggested length of every live session</p>
+  </div>
+  <div className="flex flex-col items-center text-center p-5 bg-white rounded-xl border border-gray-200 hover:border-[#800000]/40 hover:shadow-md transition-all duration-300">
+    <span className="text-2xl font-serif font-bold text-[#800000] m-0">L·R·W·S</span>
+    <p className="text-xs text-gray-600 leading-relaxed m-0 mt-1">Listening, Reading, Writing and Speaking</p>
+  </div>
+  <div className="flex flex-col items-center text-center p-5 bg-white rounded-xl border border-gray-200 hover:border-[#800000]/40 hover:shadow-md transition-all duration-300">
+    <span className="text-2xl font-serif font-bold text-[#800000] m-0">Week 4</span>
+    <p className="text-xs text-gray-600 leading-relaxed m-0 mt-1">Mini-mock, full-length mock & test-day readiness</p>
+  </div>
+</div>
+
+<div className="grid grid-cols-1 md:grid-cols-2 gap-5 my-10 not-prose">
+  <div className="rounded-2xl border border-gray-200 bg-white p-6 hover:border-[#800000]/40 hover:shadow-md transition-all duration-300">
+    <div className="flex items-center gap-3 mb-3">
+      <span className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#800000] text-white font-bold text-xs shrink-0">W1</span>
+      <h4 className="font-bold text-black m-0 text-base">Foundations & Receptive Basics</h4>
+    </div>
+    <div className="flex flex-wrap gap-1.5 mb-4">
+      <span className="text-[9px] font-medium text-gray-600 bg-gray-100 border border-gray-200 px-2 py-0.5 rounded-full">2 Live Classes</span>
+      <span className="text-[9px] font-medium text-gray-600 bg-gray-100 border border-gray-200 px-2 py-0.5 rounded-full">90–120 Minutes Each</span>
+      <span className="text-[9px] font-medium text-gray-600 bg-gray-100 border border-gray-200 px-2 py-0.5 rounded-full">Listening · Reading · Writing</span>
+    </div>
+    <ul className="space-y-3 text-sm text-gray-700 list-none p-0 m-0">
+      <li className="flex items-start gap-3">
+        <span className="inline-flex items-center justify-center w-5 h-5 rounded-full bg-[#800000]/10 text-[#800000] shrink-0 mt-0.5">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" className="w-3 h-3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        </span>
+        <div className="flex-1 min-w-0">
+          <span className="font-semibold text-black">Class 1 — Orientation & Listening (Parts 1–3)</span>
+          <span className="block text-xs text-gray-500 mt-0.5">Test interface, CLB equivalencies, active note-taking, main ideas on a single listen.</span>
+        </div>
+      </li>
+      <li className="flex items-start gap-3">
+        <span className="inline-flex items-center justify-center w-5 h-5 rounded-full bg-[#800000]/10 text-[#800000] shrink-0 mt-0.5">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" className="w-3 h-3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        </span>
+        <div className="flex-1 min-w-0">
+          <span className="font-semibold text-black">Class 2 — Reading (Parts 1–2) & Writing Task 1</span>
+          <span className="block text-xs text-gray-500 mt-0.5">Skimming & scanning, tone control, timed formal email (150–200 words, 27 min).</span>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <div className="rounded-2xl border border-gray-200 bg-white p-6 hover:border-[#800000]/40 hover:shadow-md transition-all duration-300">
+    <div className="flex items-center gap-3 mb-3">
+      <span className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#800000] text-white font-bold text-xs shrink-0">W2</span>
+      <h4 className="font-bold text-black m-0 text-base">Advanced Receptive & Core Productive</h4>
+    </div>
+    <div className="flex flex-wrap gap-1.5 mb-4">
+      <span className="text-[9px] font-medium text-gray-600 bg-gray-100 border border-gray-200 px-2 py-0.5 rounded-full">2 Live Classes</span>
+      <span className="text-[9px] font-medium text-gray-600 bg-gray-100 border border-gray-200 px-2 py-0.5 rounded-full">90–120 Minutes Each</span>
+      <span className="text-[9px] font-medium text-gray-600 bg-gray-100 border border-gray-200 px-2 py-0.5 rounded-full">Listening · Speaking · Reading · Writing</span>
+    </div>
+    <ul className="space-y-3 text-sm text-gray-700 list-none p-0 m-0">
+      <li className="flex items-start gap-3">
+        <span className="inline-flex items-center justify-center w-5 h-5 rounded-full bg-[#800000]/10 text-[#800000] shrink-0 mt-0.5">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" className="w-3 h-3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        </span>
+        <div className="flex-1 min-w-0">
+          <span className="font-semibold text-black">Class 3 — Listening (Parts 4–6) & Speaking (Tasks 1–2)</span>
+          <span className="block text-xs text-gray-500 mt-0.5">Speaker tone, attitude & distractors; the four Speaking scoring dimensions.</span>
+        </div>
+      </li>
+      <li className="flex items-start gap-3">
+        <span className="inline-flex items-center justify-center w-5 h-5 rounded-full bg-[#800000]/10 text-[#800000] shrink-0 mt-0.5">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" className="w-3 h-3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        </span>
+        <div className="flex-1 min-w-0">
+          <span className="font-semibold text-black">Class 4 — Reading (Parts 3–4) & Writing Task 2</span>
+          <span className="block text-xs text-gray-500 mt-0.5">Matching statements, spotting opinions & inference; PEEL survey response (26 min).</span>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <div className="rounded-2xl border border-gray-200 bg-white p-6 hover:border-[#800000]/40 hover:shadow-md transition-all duration-300">
+    <div className="flex items-center gap-3 mb-3">
+      <span className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#800000] text-white font-bold text-xs shrink-0">W3</span>
+      <h4 className="font-bold text-black m-0 text-base">Complex Speaking & Accuracy</h4>
+    </div>
+    <div className="flex flex-wrap gap-1.5 mb-4">
+      <span className="text-[9px] font-medium text-gray-600 bg-gray-100 border border-gray-200 px-2 py-0.5 rounded-full">2 Live Classes</span>
+      <span className="text-[9px] font-medium text-gray-600 bg-gray-100 border border-gray-200 px-2 py-0.5 rounded-full">90–120 Minutes Each</span>
+      <span className="text-[9px] font-medium text-gray-600 bg-gray-100 border border-gray-200 px-2 py-0.5 rounded-full">Speaking · Writing</span>
+    </div>
+    <ul className="space-y-3 text-sm text-gray-700 list-none p-0 m-0">
+      <li className="flex items-start gap-3">
+        <span className="inline-flex items-center justify-center w-5 h-5 rounded-full bg-[#800000]/10 text-[#800000] shrink-0 mt-0.5">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" className="w-3 h-3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        </span>
+        <div className="flex-1 min-w-0">
+          <span className="font-semibold text-black">Class 5 — Speaking (Tasks 3–5)</span>
+          <span className="block text-xs text-gray-500 mt-0.5">Describing scenes, predictions, comparing & persuading with 60-second note frameworks.</span>
+        </div>
+      </li>
+      <li className="flex items-start gap-3">
+        <span className="inline-flex items-center justify-center w-5 h-5 rounded-full bg-[#800000]/10 text-[#800000] shrink-0 mt-0.5">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" className="w-3 h-3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        </span>
+        <div className="flex-1 min-w-0">
+          <span className="font-semibold text-black">Class 6 — Speaking (Tasks 6–8) & Writing Clinic</span>
+          <span className="block text-xs text-gray-500 mt-0.5">Diplomatic phrasing & thesis building; error-log clinic (agreement, comma splices, word count).</span>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <div className="rounded-2xl border border-gray-200 bg-white p-6 hover:border-[#800000]/40 hover:shadow-md transition-all duration-300">
+    <div className="flex items-center gap-3 mb-3">
+      <span className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#800000] text-white font-bold text-xs shrink-0">W4</span>
+      <h4 className="font-bold text-black m-0 text-base">Endurance & Test-Day Readiness</h4>
+    </div>
+    <div className="flex flex-wrap gap-1.5 mb-4">
+      <span className="text-[9px] font-medium text-gray-600 bg-gray-100 border border-gray-200 px-2 py-0.5 rounded-full">2 Live Classes</span>
+      <span className="text-[9px] font-medium text-gray-600 bg-gray-100 border border-gray-200 px-2 py-0.5 rounded-full">90–120 Minutes Each</span>
+      <span className="text-[9px] font-medium text-gray-600 bg-gray-100 border border-gray-200 px-2 py-0.5 rounded-full">All 4 Modules · Mock Exams</span>
+    </div>
+    <ul className="space-y-3 text-sm text-gray-700 list-none p-0 m-0">
+      <li className="flex items-start gap-3">
+        <span className="inline-flex items-center justify-center w-5 h-5 rounded-full bg-[#800000]/10 text-[#800000] shrink-0 mt-0.5">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" className="w-3 h-3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        </span>
+        <div className="flex-1 min-w-0">
+          <span className="font-semibold text-black">Class 7 — Timed Mini-Mock & Error Analysis</span>
+          <span className="block text-xs text-gray-500 mt-0.5">Real-time pacing under strict limits, distractor traps & rubric alignment.</span>
+        </div>
+      </li>
+      <li className="flex items-start gap-3">
+        <span className="inline-flex items-center justify-center w-5 h-5 rounded-full bg-[#800000]/10 text-[#800000] shrink-0 mt-0.5">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" className="w-3 h-3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        </span>
+        <div className="flex-1 min-w-0">
+          <span className="font-semibold text-black">Class 8 — Mock Review & Final Polishing</span>
+          <span className="block text-xs text-gray-500 mt-0.5">Mock result analysis, freeze-recovery strategies for Speaking, test-day logistics & ID prep.</span>
+        </div>
+      </li>
+    </ul>
+  </div>
+</div>
+
+<p className="text-sm text-gray-700 leading-relaxed my-6">Between live sessions you complete timed homework — formal emails, survey responses and recorded speaking tasks — and submit sets for instructor grading. Week 4 closes with a full-length, uninterrupted mock exam under real test-day conditions, so you walk into the CELPIP test centre knowing exactly what to expect.</p>
+
+<div className="not-prose my-12">
+  <div className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#3b0a0a] via-[#7f1d1d] to-[#3b0a0a] shadow-xl">
+    <div className="absolute inset-0 opacity-10 [background-image:repeating-linear-gradient(45deg,rgba(255,255,255,0.15)_0,rgba(255,255,255,0.15)_1px,transparent_0,transparent_50%)] [background-size:12px_12px]" aria-hidden="true"></div>
+    <div className="relative z-10 p-6 sm:p-8 text-white text-center">
+      <h3 className="text-xl sm:text-2xl font-serif font-bold text-white mb-3 leading-tight">Not sure the course fits your level?</h3>
+      <p className="text-white/70 text-sm sm:text-base leading-relaxed mb-6 max-w-2xl mx-auto">Explore the full 4-week, 8-class syllabus on our dedicated CELPIP course page — or WhatsApp us for a free, honest assessment before you enroll. No pressure, no over-promising.</p>
+      <div className="flex flex-wrap justify-center gap-3">
+        <a href="/celpip" aria-label="Learn more on the dedicated CELPIP course page" className="inline-flex items-center justify-center whitespace-nowrap bg-white text-[#800000] hover:bg-white/90 rounded-full font-semibold text-sm px-8 h-11 transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#3b0a0a] focus-visible:rounded-full">
+          Learn More
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="w-4 h-4 ml-2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+        <a href="https://forms.gle/7wFudh4kSAGbp3Vm9" target="_blank" rel="noopener noreferrer" aria-label="Enroll in the CELPIP prep course via the registration form (opens in a new tab)" className="inline-flex items-center justify-center whitespace-nowrap rounded-full border border-white/60 bg-transparent text-white hover:bg-white/10 font-semibold text-sm px-6 h-11 transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#3b0a0a] focus-visible:rounded-full">
+          Enroll Now
+        </a>
+        <a href="https://wa.me/8801896060702" target="_blank" rel="noopener noreferrer" aria-label="Contact us on WhatsApp (opens in a new tab)" className="inline-flex items-center justify-center whitespace-nowrap rounded-full border border-white/60 bg-transparent text-white hover:bg-white/10 font-semibold text-sm px-6 h-11 transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#3b0a0a] focus-visible:rounded-full">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5 mr-2 text-[#25D366]" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"></path></svg>
+          Contact Us
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
 ## Why Take a Prep Course With an Immigration Consultancy?
 
 Most language centers focus purely on teaching English. As a professional immigration consultancy firm led by a Licensed Regulated Canadian Immigration Consultant (RCIC), Riffat H. Mohaimen (R710078), we approach language testing from an immigration perspective. Here is why that matters:
@@ -315,21 +497,19 @@ Most language centers focus purely on teaching English. As a professional immigr
 
 ## Official CELPIP Partner in Bangladesh
 
-<div className="not-prose my-10 rounded-xl border-l-4 border-[#800000] bg-gray-50 p-6 md:p-8">
-  <div className="flex items-start gap-4">
-    <span className="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#800000] text-white shrink-0">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="w-5 h-5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
-    </span>
-    <div className="flex-1 min-w-0">
-      <h4 className="text-base font-bold text-black m-0 mb-2">Official CELPIP Partner in Bangladesh</h4>
-      <p className="text-sm text-gray-700 leading-relaxed m-0 mb-4">We are proud to be an officially recognized partner of CELPIP in Bangladesh. Trust our certified trainers to guide you through the test format and help you achieve your desired CLB score.</p>
-      <div className="flex flex-col sm:flex-row gap-3 justify-start">
-        <a href="https://www.celpip.ca/celpip-for-agents/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-[#800000] text-white px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-[#600000] transition-colors shadow-sm">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="w-4 h-4"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg>
+<div className="not-prose my-10">
+  <div className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#3b0a0a] via-[#7f1d1d] to-[#3b0a0a] shadow-xl">
+    <div className="absolute inset-0 opacity-10 [background-image:repeating-linear-gradient(45deg,rgba(255,255,255,0.15)_0,rgba(255,255,255,0.15)_1px,transparent_0,transparent_50%)] [background-size:12px_12px]" aria-hidden="true"></div>
+    <div className="relative z-10 p-6 sm:p-7 text-white">
+      <h3 className="font-serif font-bold text-white text-lg mb-2">Want to verify our official partnership?</h3>
+      <p className="text-white/70 text-sm leading-relaxed mb-5 max-w-2xl">We are proud to be an officially recognized partner of CELPIP in Bangladesh — trust our certified trainers to guide you through the test format and help you achieve your desired CLB score.</p>
+      <div className="flex flex-wrap gap-3">
+        <a href="https://www.celpip.ca/celpip-for-agents/" target="_blank" rel="noopener noreferrer" aria-label="Verify our CELPIP partnership on the official CELPIP website (opens in a new tab)" className="inline-flex items-center justify-center whitespace-nowrap bg-white text-[#800000] hover:bg-white/90 rounded-full font-semibold text-sm px-8 h-11 transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#3b0a0a] focus-visible:rounded-full">
           Verify Partnership
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="w-4 h-4 ml-2" aria-hidden="true"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg>
         </a>
-        <a href="https://www.facebook.com/celpipbd" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-white border border-gray-300 text-black px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-gray-50 transition-colors shadow-sm">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="w-4 h-4"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+        <a href="https://www.facebook.com/celpipbd" target="_blank" rel="noopener noreferrer" aria-label="Visit our CELPIP Bangladesh Facebook page (opens in a new tab)" className="inline-flex items-center justify-center whitespace-nowrap rounded-full border border-white/60 bg-transparent text-white hover:bg-white/10 font-semibold text-sm px-6 h-11 transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#3b0a0a] focus-visible:rounded-full">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="w-4 h-4 mr-2" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
           Facebook
         </a>
       </div>
@@ -344,7 +524,7 @@ Most language centers focus purely on teaching English. As a professional immigr
     <summary className="flex cursor-pointer items-center justify-between gap-4 p-5 font-semibold text-black list-none hover:bg-gray-50 transition-colors">
       <span className="flex items-center gap-3 min-w-0">
         <span className="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-[#800000] text-white font-bold text-xs shrink-0">Q</span>
-        <span className="text-sm md:text-base truncate">Which is easier, IELTS or CELPIP?</span>
+        <span className="text-sm md:text-base">Which is easier, IELTS or CELPIP?</span>
       </span>
       <span className="inline-flex items-center justify-center w-7 h-7 rounded-full bg-[#800000]/10 text-[#800000] shrink-0 transition-transform group-open:rotate-180">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" className="w-3.5 h-3.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
@@ -358,7 +538,7 @@ Most language centers focus purely on teaching English. As a professional immigr
     <summary className="flex cursor-pointer items-center justify-between gap-4 p-5 font-semibold text-black list-none hover:bg-gray-50 transition-colors">
       <span className="flex items-center gap-3 min-w-0">
         <span className="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-[#800000] text-white font-bold text-xs shrink-0">Q</span>
-        <span className="text-sm md:text-base truncate">What IELTS score is required for Canada PR?</span>
+        <span className="text-sm md:text-base">What IELTS score is required for Canada PR?</span>
       </span>
       <span className="inline-flex items-center justify-center w-7 h-7 rounded-full bg-[#800000]/10 text-[#800000] shrink-0 transition-transform group-open:rotate-180">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" className="w-3.5 h-3.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
@@ -372,7 +552,7 @@ Most language centers focus purely on teaching English. As a professional immigr
     <summary className="flex cursor-pointer items-center justify-between gap-4 p-5 font-semibold text-black list-none hover:bg-gray-50 transition-colors">
       <span className="flex items-center gap-3 min-w-0">
         <span className="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-[#800000] text-white font-bold text-xs shrink-0">Q</span>
-        <span className="text-sm md:text-base truncate">Can I apply for Express Entry without IELTS?</span>
+        <span className="text-sm md:text-base">Can I apply for Express Entry without IELTS?</span>
       </span>
       <span className="inline-flex items-center justify-center w-7 h-7 rounded-full bg-[#800000]/10 text-[#800000] shrink-0 transition-transform group-open:rotate-180">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" className="w-3.5 h-3.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
@@ -386,7 +566,7 @@ Most language centers focus purely on teaching English. As a professional immigr
     <summary className="flex cursor-pointer items-center justify-between gap-4 p-5 font-semibold text-black list-none hover:bg-gray-50 transition-colors">
       <span className="flex items-center gap-3 min-w-0">
         <span className="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-[#800000] text-white font-bold text-xs shrink-0">Q</span>
-        <span className="text-sm md:text-base truncate">How long are IELTS and CELPIP scores valid for IRCC?</span>
+        <span className="text-sm md:text-base">How long are IELTS and CELPIP scores valid for IRCC?</span>
       </span>
       <span className="inline-flex items-center justify-center w-7 h-7 rounded-full bg-[#800000]/10 text-[#800000] shrink-0 transition-transform group-open:rotate-180">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" className="w-3.5 h-3.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
@@ -404,17 +584,17 @@ Navigating language test requirements can be confusing, especially when your CRS
 
 <div className="not-prose my-12">
   <div className="bg-gradient-to-br from-[#3b0a0a] via-[#7f1d1d] to-[#3b0a0a] rounded-3xl p-8 sm:p-12 text-white text-center relative overflow-hidden shadow-xl">
-    <div className="absolute inset-0 opacity-10 [background-image:repeating-linear-gradient(45deg,rgba(255,255,255,0.15)_0,rgba(255,255,255,0.15)_1px,transparent_0,transparent_50%)] [background-size:12pxx12px]" aria-hidden="true"></div>
+    <div className="absolute inset-0 opacity-10 [background-image:repeating-linear-gradient(45deg,rgba(255,255,255,0.15)_0,rgba(255,255,255,0.15)_1px,transparent_0,transparent_50%)] [background-size:12px_12px]" aria-hidden="true"></div>
     <div className="relative z-10">
       <p className="text-xs font-semibold uppercase tracking-widest text-white/70 mb-4">IELTS & CELPIP Assessment</p>
       <h3 className="text-2xl sm:text-3xl font-serif font-bold text-white mb-6 leading-tight">Ready to Maximize Your CRS Score?</h3>
       <p className="text-white/80 text-base sm:text-lg leading-relaxed mb-8 max-w-2xl mx-auto">Stop guessing about CLB 9 thresholds, IELTS vs CELPIP format, and CRS point optimization. Get your language profile assessed by a licensed RCIC and align your test prep with your immigration goals.</p>
       <div className="flex flex-col sm:flex-row gap-3 justify-center items-center">
-        <a href="https://calendly.com/riffatmohaimen" target="_blank" rel="noopener noreferrer" aria-label="Book a consultation" className="inline-flex items-center justify-center bg-white text-[#800000] hover:bg-white/90 rounded-full font-bold text-base px-10 h-12 hover:scale-105 transition-all duration-300 focus:outline-none focus-visible:outline-none focus-visible:ring-0 focus-visible:ring-offset-0">
+        <a href="https://calendly.com/riffatmohaimen" target="_blank" rel="noopener noreferrer" aria-label="Book a consultation" className="inline-flex items-center justify-center whitespace-nowrap bg-white text-[#800000] hover:bg-white/90 rounded-full font-bold text-base px-10 h-12 hover:scale-105 transition-all duration-300 focus:outline-none focus-visible:outline-none focus-visible:ring-0 focus-visible:ring-offset-0">
           Book Consultation
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="w-5 h-5 ml-2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
         </a>
-        <a href="/contact" aria-label="Contact us" className="inline-flex items-center justify-center bg-transparent border border-white/60 text-white hover:bg-white/10 rounded-full font-bold text-base px-10 h-12 hover:scale-105 transition-all duration-300 focus:outline-none focus-visible:outline-none focus-visible:ring-0 focus-visible:ring-offset-0">
+        <a href="/contact" aria-label="Contact us" className="inline-flex items-center justify-center whitespace-nowrap bg-transparent border border-white/60 text-white hover:bg-white/10 rounded-full font-bold text-base px-10 h-12 hover:scale-105 transition-all duration-300 focus:outline-none focus-visible:outline-none focus-visible:ring-0 focus-visible:ring-offset-0">
           Contact Us
         </a>
       </div>

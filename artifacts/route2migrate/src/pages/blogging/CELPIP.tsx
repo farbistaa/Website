@@ -92,7 +92,14 @@ function TypeEffect({ text, className = "", speed = 45 }: { text: string; classN
   return (
     <span ref={ref} className={`relative inline-block ${className}`}>
       <span className="sr-only">{text}</span>
-      <span className="invisible" aria-hidden="true">{text}</span>
+      {/* Invisible spacer mirrors the caret's inline box (w-[3px] + ml-1) so the
+          layout already reserves room for it — otherwise the caret overflows the
+          reserved text width and wraps onto the next line once the full text is
+          typed. Keeps the caret glued to the last typed character on the same line. */}
+      <span className="invisible" aria-hidden="true">
+        {text}
+        <span className="inline-block w-[3px] h-[0.9em] ml-1 align-middle" />
+      </span>
       <span className="absolute inset-0" aria-hidden="true">
         {displayed}
         {!hideCursor && (
